@@ -179,6 +179,7 @@ modules:
   - name: ultrastardx
     buildsystem: autotools
     config-opts:
+      - --enable-flatpak
       - --with-libprojectM
       - --with-opencv-cxx-api
     post-install:
@@ -192,16 +193,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/UltraStar-Deluxe/USDX.git
-        tag: v2026.12.0
-        commit: 0831490befc6c7ab90d735c559f80fd585453189
+        commit: bce7613d8ebdac03fd09088cd7b2f2994cc0ec1d
         disable-submodules: true
-      - type: patch
-        paths:
-          - patches/install-data.patch
-          - patches/instructions.patch
-          - patches/ldflags.patch
-          - patches/debinfo.patch
-          - patches/find-debinfo.patch
       - type: shell
         commands:
 # Workaround for flathub/org.freedesktop.Sdk.Extension.freepascal#10
