@@ -193,7 +193,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/UltraStar-Deluxe/USDX.git
-        commit: bce7613d8ebdac03fd09088cd7b2f2994cc0ec1d
+        tag: v2026.12.1
+        commit: 3482db347fbaac51cb4273b2d796892b2e6bc22b
         disable-submodules: true
       - type: shell
         commands:
